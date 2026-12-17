@@ -1,4 +1,4 @@
-# Computer Networks Lab – Experiments 1 to 4
+# Computer Networks Lab – Experiments 1 to 3
 
 A ready-to-open VS Code project containing the first four Computer Networks Lab experiments.
 

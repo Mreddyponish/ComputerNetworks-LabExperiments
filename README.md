@@ -20,10 +20,6 @@ A ready-to-open VS Code project containing the first four Computer Networks Lab 
 - `01-network-hardware-troubleshooting/` – Windows networking commands and practical instructions.
 - `02-dns-client-server/` – DNS lookup client and TCP server.
 - `03-udp-client-server/` – UDP message client and server.
-- `04-tcp-file-transfer/` – TCP file-transfer client and server.
-- `.vscode/` – VS Code extension recommendations.
-- `.gitignore` – files Git should not upload.
-- `requirements.txt` – confirms no external packages are needed.
 
 ## Run the experiments
 
@@ -57,21 +53,6 @@ cd 03-udp-client-server
 python udp_client.py
 ```
 Enter messages; type `exit` in the client to stop it.
-
-### Experiment 4 – TCP file transfer
-Terminal 1:
-```bash
-cd 04-tcp-file-transfer
-python tcp_server.py
-```
-Terminal 2:
-```bash
-cd 04-tcp-file-transfer
-python tcp_client.py
-```
-When asked, enter the full path to a test file. The server saves the received copy in `received_files/`.
-
-For a same-computer test, the client uses `127.0.0.1`. For two-computer testing, change `SERVER_HOST` in `tcp_client.py` to the server computer's IPv4 address. The server firewall may need to allow inbound TCP port 5001.
 
 ## Upload to GitHub
 Create a new empty GitHub repository. In the VS Code terminal, make sure the current directory is this project folder, then run:
